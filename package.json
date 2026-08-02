@@ -1,0 +1,22 @@
+{
+  "name": "oracle-sql-developer-classic",
+  "displayName": "Oracle SQL Developer Classic",
+  "description": "Tema claro que imita el aspecto clásico de Oracle SQL Developer.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Oracle SQL Developer Classic",
+        "uiTheme": "vs",
+        "path": "./themes/oracle-sql-developer-classic-color-theme.json"
+      }
+    ]
+  }
+}
